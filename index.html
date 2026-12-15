@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#9f1d2d">
+  <meta name="description" content="Amigo Secreto de Meias de Natal — 25 de dezembro de 2026, às 16h.">
+  <title>Amigo Secreto de Meias 🎄</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Amigo Secreto de Meias - início"><span>🎄</span> Natal em família</a>
+    <a class="nav-link" href="#participantes">Participantes</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>✦</span> Uma brincadeira cheia de carinho <span>✦</span></div>
+        <h1>Amigo Secreto<br><em>de Meias</em> <span class="title-tree">🎄</span></h1>
+        <p class="intro">Prepare sua meia mais divertida! Nosso encontro de Natal está chegando — e tem uma surpresa esperando por você.</p>
+        <div class="event-pill">
+          <span class="event-icon">🎁</span>
+          <span><strong>25 de dezembro de 2026</strong><small>Às 16h · nosso encontro especial</small></span>
+        </div>
+        <a class="primary-button" href="#descobrir">Descobrir meu amigo <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de presentes e meia de Natal">
+        <div class="art-spark spark-one">✦</div><div class="art-spark spark-two">✧</div>
+        <div class="sock">🧦</div>
+        <div class="gift gift-large"><span>✦</span></div>
+        <div class="gift gift-small"><span>✧</span></div>
+        <div class="holly">🌿</div>
+        <div class="art-caption">Ho ho ho! <span>♥</span></div>
+      </div>
+    </section>
+
+    <section class="countdown-section">
+      <div class="section-kicker">A contagem regressiva começou</div>
+      <h2>Falta pouco para a diversão!</h2>
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div class="time-card"><strong id="days">---</strong><span>dias</span></div>
+        <div class="time-card"><strong id="hours">--</strong><span>horas</span></div>
+        <div class="time-card"><strong id="minutes">--</strong><span>minutos</span></div>
+        <div class="time-card"><strong id="seconds">--</strong><span>segundos</span></div>
+      </div>
+      <p class="countdown-note" id="countdown-note">Até nosso encontro natalino ✨</p>
+    </section>
+
+    <section class="participants-section" id="participantes">
+      <div class="section-kicker">Nossa turma</div>
+      <h2>Quem vai entrar na brincadeira?</h2>
+      <p class="section-description">11 pessoas, muitas risadas e uma meia surpresa para cada uma!</p>
+      <div class="participants-grid" id="participants-grid"></div>
+    </section>
+
+    <section class="reveal-section" id="descobrir">
+      <div class="reveal-card">
+        <div class="reveal-decoration">🎀</div>
+        <div class="section-kicker light">Chegou a hora!</div>
+        <h2>Descubra seu<br><em>amigo secreto</em></h2>
+        <p class="reveal-description">Escolha seu nome, digite seu PIN pessoal e prepare-se para abrir seu presente.</p>
+        <form id="reveal-form" autocomplete="off">
+          <label for="participant">Quem é você?</label>
+          <select id="participant" required>
+            <option value="">Selecione seu nome</option>
+          </select>
+          <label for="pin">Seu PIN de acesso</label>
+          <input id="pin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="Digite os 4 números" required>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <button class="reveal-button" type="submit">Abrir meu presente <span>🎁</span></button>
+        </form>
+        <p class="privacy-note">Psst... veja seu resultado em particular e mantenha o segredo! 🤫</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Feito com ❤️ para nossa família</span><span>Feliz Natal! 🎅</span></footer>
+
+  <div class="modal" id="result-modal" role="dialog" aria-modal="true" aria-labelledby="result-title" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="close-modal" id="close-modal" aria-label="Fechar">×</button>
+      <div class="confetti" aria-hidden="true">✦　✧　✦　✧　✦</div>
+      <div class="present-animation" id="present-animation" aria-hidden="true">
+        <div class="present-box"><div class="present-lid"></div><div class="present-ribbon"></div></div>
+      </div>
+      <p class="modal-kicker">Seu presente especial é...</p>
+      <h2 id="result-title">Surpresa!</h2>
+      <p class="result-name" id="result-name"></p>
+      <p class="secret-message">Agora é segredo!<br>Não conte para ninguém! 🤫</p>
+      <button class="done-button" id="done-button">Fechar com carinho ❤️</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
